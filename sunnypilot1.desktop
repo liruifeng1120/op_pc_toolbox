@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Exec=gnome-terminal -e "bash -c '/home/$LOGNAME/cp-pc/start_carrotpilot_with_layout.sh;$SHELL'"
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name[zh_CN]=CarrotPilot
+Name=CarrotPilot with Layout
+Comment[zh_CN]=启动 CarrotPilot 并自动布局摄像头窗口
+Comment=Start CarrotPilot with automatic camera window layout
+Icon=/home/$LOGNAME/cp-pc/logo.ico
+
